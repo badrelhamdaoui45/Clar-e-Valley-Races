@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Mountain, Menu } from 'lucide-react';
+import { Trophy, Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
@@ -23,7 +23,7 @@ export function Header() {
     <header className="bg-background/80 backdrop-blur-sm sticky top-0 z-40 w-full border-b">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" prefetch={false}>
-          <Mountain className="h-8 w-8 text-primary" />
+          <Trophy className="h-8 w-8 text-primary" />
           <span className="font-headline text-2xl font-bold text-foreground">Marathon de la Clarée</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6">
@@ -59,7 +59,7 @@ export function Header() {
             <SheetContent side="right">
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
-                  <Mountain className="h-8 w-8 text-primary" />
+                  <Trophy className="h-8 w-8 text-primary" />
                   <span className="font-headline text-2xl font-bold text-foreground">Marathon de la Clarée</span>
                 </Link>
                 <nav className="grid gap-4">

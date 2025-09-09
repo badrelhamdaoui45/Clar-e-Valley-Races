@@ -1,4 +1,4 @@
-import { Mountain, Facebook, Twitter, Instagram } from 'lucide-react';
+import { Trophy, Facebook, Twitter, Instagram } from 'lucide-react';
 import Link from 'next/link';
 
 export function Footer() {
@@ -7,7 +7,7 @@ export function Footer() {
       <div className="container mx-auto px-4 md:px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
         <div className="flex flex-col items-start gap-4">
           <Link href="/" className="flex items-center gap-2" prefetch={false}>
-            <Mountain className="h-8 w-8 text-primary" />
+            <Trophy className="h-8 w-8 text-primary" />
             <span className="font-headline text-2xl font-bold text-foreground">Marathon de la Clarée</span>
           </Link>
           <p className="text-sm">Promoting popular races in the beautiful Clarée Valley.</p>
