@@ -2,11 +2,9 @@
 
 import { useState, useMemo } from 'react';
 import Image from 'next/image';
-import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { galleryPhotos } from '@/lib/data';
-import { Camera, PlusCircle } from 'lucide-react';
-import Link from 'next/link';
+import { Camera } from 'lucide-react';
 
 export default function GalleryPage() {
   const [selectedYear, setSelectedYear] = useState<string>('all');
@@ -32,7 +30,7 @@ export default function GalleryPage() {
           </p>
         </div>
 
-        <div className="flex flex-col md:flex-row gap-4 mb-8 p-4 border rounded-lg bg-card justify-between items-center">
+        <div className="flex flex-col md:flex-row gap-4 mb-8 p-4 border rounded-lg bg-card justify-start items-center">
           <div className="flex flex-col md:flex-row gap-4">
             <Select value={selectedYear} onValueChange={setSelectedYear}>
               <SelectTrigger className="w-full md:w-[180px]">
@@ -55,12 +53,6 @@ export default function GalleryPage() {
               </SelectContent>
             </Select>
           </div>
-           <Button asChild>
-            <Link href="/gallery/generate">
-              <PlusCircle className="mr-2 h-4 w-4" />
-              Generate with AI
-            </Link>
-          </Button>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
