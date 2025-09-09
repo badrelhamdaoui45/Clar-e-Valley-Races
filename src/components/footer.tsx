@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col items-start gap-4">
           <Link href="/" className="flex items-center gap-2" prefetch={false}>
             <Mountain className="h-8 w-8 text-primary" />
-            <span className="font-headline text-2xl font-bold text-foreground">Clarée Races</span>
+            <span className="font-headline text-2xl font-bold text-foreground">Marathon de la Clarée</span>
           </Link>
           <p className="text-sm">Promoting popular races in the beautiful Clarée Valley.</p>
         </div>
@@ -39,7 +39,7 @@ export function Footer() {
         </div>
       </div>
       <div className="container mx-auto px-4 md:px-6 mt-8 text-center text-sm">
-        &copy; {new Date().getFullYear()} Le Marathon de la Clarée. All rights reserved.
+        &copy; {new Date().getFullYear()} Marathon de la Clarée. All rights reserved.
       </div>
     </footer>
   );

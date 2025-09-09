@@ -6,8 +6,8 @@ import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Clarée Valley Races',
-  description: 'Vibrant and informative website for LE MARATHON DE LA CLAREE, promoting popular races in the Clarée Valley.',
+  title: 'Marathon de la Clarée',
+  description: 'Vibrant and informative website for Marathon de la Clarée, promoting popular races in the Clarée Valley.',
 };
 
 export default function RootLayout({

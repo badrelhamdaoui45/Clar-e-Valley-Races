@@ -26,7 +26,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative text-center text-white px-4">
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold drop-shadow-lg">
-            Le Marathon de la Clarée
+            Marathon de la Clarée
           </h1>
           <p className="mt-4 max-w-2xl mx-auto text-lg md:text-xl">
             Experience the heart of the Alps. Unforgettable races in a breathtaking valley.

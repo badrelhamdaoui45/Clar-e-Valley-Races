@@ -24,7 +24,7 @@ export function Header() {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" prefetch={false}>
           <Mountain className="h-8 w-8 text-primary" />
-          <span className="font-headline text-2xl font-bold text-foreground">Clarée Races</span>
+          <span className="font-headline text-2xl font-bold text-foreground">Marathon de la Clarée</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6">
           {navItems.map((item) => (
@@ -60,7 +60,7 @@ export function Header() {
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
                   <Mountain className="h-8 w-8 text-primary" />
-                  <span className="font-headline text-2xl font-bold text-foreground">Clarée Races</span>
+                  <span className="font-headline text-2xl font-bold text-foreground">Marathon de la Clarée</span>
                 </Link>
                 <nav className="grid gap-4">
                   {navItems.map((item) => (
