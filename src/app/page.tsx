@@ -97,8 +97,8 @@ export default function Home() {
               Explore moments of triumph and breathtaking scenery from past events.
             </p>
           </div>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            {galleryPhotos.slice(0, 4).map((photo) => (
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+            {galleryPhotos.map((photo) => (
               <Link href="/gallery" key={photo.id} className="block relative aspect-square overflow-hidden rounded-lg group">
                 <Image
                   src={photo.src}
