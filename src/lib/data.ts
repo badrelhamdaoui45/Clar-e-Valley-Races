@@ -47,3 +47,14 @@ export const results = [
     { year: 2022, race: "SkyRace des Anges", runnerName: "Jim Walmsley", time: "02:12:05", position: 1 },
     { year: 2022, race: "Trail des Contreforts", runnerName: "Stian Angermund", time: "01:03:15", position: 1 },
 ];
+
+export const galleryPhotos = [
+  { id: 1, src: '/MARA1.png', alt: 'Runner celebrating at the finish line.', category: 'people', hint: 'runner celebration' },
+  { id: 2, src: '/MARA2.png', alt: 'A group of runners on a mountain trail.', category: 'scenery', hint: 'mountain runners' },
+  { id: 3, src: '/MARA3.png', alt: 'Stunning view of the Clarée Valley at sunrise.', category: 'scenery', hint: 'valley sunrise' },
+  { id: 4, src: '/MARA4.png', alt: 'Close-up of a trail running shoe in action.', category: 'action', hint: 'running shoe' },
+  { id: 5, src: '/MARA5.png', alt: 'Volunteers handing out water at a refreshment point.', category: 'people', hint: 'race volunteers' },
+  { id: 6, src: '/MARA6.png', alt: 'Kid proudly showing their medal after the children\'s race.', category: 'people', hint: 'child medal' },
+  { id: 7, src: '/MARA7.png', alt: 'Drone shot of the race start.', category: 'event', hint: 'race start' },
+  { id: 8, src: '/MARA8.png', alt: 'A runner looking at the mountain view.', category: 'scenery', hint: 'runner mountain' },
+];
