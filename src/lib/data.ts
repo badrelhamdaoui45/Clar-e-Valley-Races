@@ -48,10 +48,10 @@ export const results = [
 ];
 
 export const galleryPhotos = [
-  { id: 1, src: "https://picsum.photos/800/600", alt: "Runner on a mountain ridge", year: 2023, raceType: "SkyRace des Anges", hint: "mountain runner" },
-  { id: 2, src: "https://picsum.photos/800/601", alt: "Group of runners at the starting line", year: 2023, raceType: "Trail des Contreforts", hint: "race start" },
-  { id: 3, src: "https://picsum.photos/801/600", alt: "Child receiving a medal", year: 2023, raceType: "Ronde des Enfants", hint: "child medal" },
-  { id: 4, src: "https://picsum.photos/800/602", alt: "A runner with a backdrop of the valley", year: 2022, raceType: "SkyRace des Anges", hint: "valley view" },
+  { id: 1, src: "/MARA1.png", alt: "Runner on a mountain ridge", year: 2023, raceType: "SkyRace des Anges", hint: "mountain runner" },
+  { id: 2, src: "/MARA2.png", alt: "Group of runners at the starting line", year: 2023, raceType: "Trail des Contreforts", hint: "race start" },
+  { id: 3, src: "/MARA3.png", alt: "Child receiving a medal", year: 2023, raceType: "Ronde des Enfants", hint: "child medal" },
+  { id: 4, src: "/MARA4.png", alt: "A runner with a backdrop of the valley", year: 2022, raceType: "SkyRace des Anges", hint: "valley view" },
   { id: 5, src: "https://picsum.photos/802/600", alt: "Runners in a forest trail", year: 2022, raceType: "Trail des Contreforts", hint: "forest trail" },
   { id: 6, src: "https://picsum.photos/800/603", alt: "Finish line celebration", year: 2023, raceType: "SkyRace des Anges", hint: "finish line" },
   { id: 7, src: "https://picsum.photos/803/600", alt: "Spectators cheering", year: 2023, raceType: "Trail des Contreforts", hint: "crowd cheering" },
