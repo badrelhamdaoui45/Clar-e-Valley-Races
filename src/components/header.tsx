@@ -12,7 +12,6 @@ const navItems = [
   { href: '/', label: 'Home' },
   { href: '/races', label: 'Races' },
   { href: '/results', label: 'Results' },
-  { href: '/gallery', label: 'Gallery' },
 ];
 
 export function Header() {

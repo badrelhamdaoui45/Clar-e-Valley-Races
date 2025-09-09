@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Calendar, TrendingUp, Sprout, Rabbit, ArrowRight } from 'lucide-react';
-import { races, galleryPhotos } from '@/lib/data';
+import { races } from '@/lib/data';
 
 const iconMap: { [key: string]: React.ReactNode } = {
   TrendingUp: <TrendingUp className="w-8 h-8 text-accent" />,
@@ -85,38 +85,6 @@ export default function Home() {
                 </CardContent>
               </Card>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="gallery-preview" className="py-16 md:py-24 bg-muted">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">Glimpses of Glory</h2>
-            <p className="mt-2 text-muted-foreground max-w-xl mx-auto">
-              Explore moments of triumph and breathtaking scenery from past events.
-            </p>
-          </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {galleryPhotos.slice(0, 4).map((photo) => (
-              <Link href="/gallery" key={photo.id} className="block relative aspect-square overflow-hidden rounded-lg group">
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  data-ai-hint={photo.hint}
-                  fill
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors" />
-              </Link>
-            ))}
-          </div>
-           <div className="text-center mt-12">
-            <Button size="lg" variant="secondary" asChild>
-              <Link href="/gallery">
-                View Full Gallery <ArrowRight className="ml-2 w-4 h-4" />
-              </Link>
-            </Button>
           </div>
         </div>
       </section>

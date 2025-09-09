@@ -18,7 +18,6 @@ export function Footer() {
             <ul className="space-y-2">
               <li><Link href="/races" className="hover:text-primary transition-colors">Races</Link></li>
               <li><Link href="/results" className="hover:text-primary transition-colors">Results</Link></li>
-              <li><Link href="/gallery" className="hover:text-primary transition-colors">Gallery</Link></li>
             </ul>
           </div>
           <div>

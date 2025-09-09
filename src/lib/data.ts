@@ -47,14 +47,3 @@ export const results = [
     { year: 2022, race: "SkyRace des Anges", runnerName: "Jim Walmsley", time: "02:12:05", position: 1 },
     { year: 2022, race: "Trail des Contreforts", runnerName: "Stian Angermund", time: "01:03:15", position: 1 },
 ];
-
-export const galleryPhotos = [
-  { id: 1, src: "/MARA1.png", alt: "Runner on a mountain ridge", year: 2023, raceType: "SkyRace des Anges", hint: "mountain runner" },
-  { id: 2, src: "/MARA2.png", alt: "Group of runners at the starting line", year: 2023, raceType: "Trail des Contreforts", hint: "race start" },
-  { id: 3, src: "/MARA3.png", alt: "Child receiving a medal", year: 2023, raceType: "Ronde des Enfants", hint: "child medal" },
-  { id: 4, src: "/MARA4.png", alt: "A runner with a backdrop of the valley", year: 2022, raceType: "SkyRace des Anges", hint: "valley view" },
-  { id: 5, src: "/MARA5.png", alt: "Runners in a forest trail", year: 2022, raceType: "Trail des Contreforts", hint: "forest trail" },
-  { id: 6, src: "/MARA6.png", alt: "Finish line celebration", year: 2023, raceType: "SkyRace des Anges", hint: "finish line" },
-  { id: 7, src: "/MARA7.png", alt: "Spectators cheering", year: 2023, raceType: "Trail des Contreforts", hint: "crowd cheering" },
-  { id: 8, src: "/MARA8.png", alt: "Drone shot of the race", year: 2022, raceType: "SkyRace des Anges", hint: "drone race" },
-];
