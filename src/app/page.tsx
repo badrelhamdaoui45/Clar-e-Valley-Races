@@ -16,7 +16,7 @@ export default function Home() {
     <div className="flex flex-col min-h-[100dvh]">
       <section className="relative h-[60vh] md:h-[80vh] w-full flex items-center justify-center">
         <Image
-          src="https://picsum.photos/1920/1080"
+          src="/MARA4.png"
           alt="Scenic view of the Clarée Valley"
           data-ai-hint="mountain valley"
           fill
